@@ -1,0 +1,247 @@
+body{margin: 0;}
+#dios{position: relative;}
+
+#bideo{
+      position: absolute;
+      z-index: 1;  
+}
+
+
+
+
+#SUPREMO{
+    position: absolute;
+    z-index: 2;
+    overflow-y: hidden;
+    
+    height:600px;
+    width:1264px;
+}
+
+
+#ventana_de_logueo{
+
+
+background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.37); /* Borde sutil que simula el reflejo del cristal */
+  border-radius: 16px;                         /* Esquinas suaves */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2); /* Sombra para darle profundidad */
+      height: 570px;
+    width: 500px;
+    margin-top: 7px;
+    margin-left: 390px;
+    border-radius: 40px;
+}
+
+
+
+
+ /*background: linear-gradient(to right,#ff42b6, #fcd01d);  mi version del fondo de vidrio */
+/*
+#ventana_de_logueo{
+    position: relative;
+    margin-top: 7px;
+    margin-left: 390px;
+    border-radius: 40px;
+   
+    border: 5px rgb(253, 253, 253) solid;
+    
+    height: 570px;
+    width: 500px;
+
+}
+
+
+
+#ventana_de_logueo::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  
+  
+  background: rgba(255, 255, 255, 0.8); 
+  
+  
+  filter: blur(1px); 
+  
+ 
+  z-index: -1; 
+  
+  
+  border-radius: 40px; 
+}
+
+*/
+
+/* filter: blur(90px);*/
+
+
+
+
+#g-mail{
+height: 100px;
+width: 400px;
+margin-left: 50px;
+margin-bottom: 5%;
+border-radius: 60px;
+font-size: 25px;/*30px*/
+text-align: center;
+ border: black solid 3px;
+}
+
+
+#contrasena{
+height: 100px;
+width: 400px;
+margin-left:50px;
+margin-bottom: 5%;
+border-radius: 60px;
+font-size: 30px;
+text-align: center;
+ border: black solid 3px;
+}
+
+#texto_loguing{
+    font-family: sans-serif;
+    margin-left:150px;
+    font-weight: bold;
+}
+
+#acceder{
+    font-family: sans-serif;
+    font-weight: bold;
+    margin-left: 2%;
+    
+    height:35px;
+    width:150px;
+    border-radius: 60px;
+    border: black solid 3px;
+}
+
+#ver_clave{
+    font-family: sans-serif;
+    font-weight: bold;
+    margin-left: 36%;
+    
+    height:35px;
+    width:150px;
+    border-radius: 60px;
+
+    color: aliceblue;
+    background-color: black;
+    border: black solid 3px;
+
+}
+
+
+
+
+#logo{
+
+    margin-left: 160px;
+    
+}
+
+
+
+#intro{
+    overflow-y: auto;
+    background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.37); /* Borde sutil que simula el reflejo del cristal */
+  border-radius: 16px;                         /* Esquinas suaves */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2); /* Sombra para darle profundidad */
+      height: 570px;
+    width: 500px;
+    margin-top: 7px;
+    margin-left: 390px;
+    border-radius: 40px;
+    
+    height: 570px;
+    width: 500px;
+    margin-top: 50px;
+    margin-left: 390px;
+}
+
+#intro h1{
+    text-align: center;
+}
+
+#intro h2{
+    text-align: center;
+}
+
+#intro p{
+    text-align:justify;
+    font-size: 25px;
+}
+
+#intro button{
+    border-radius: 50px;
+    border: rgb(255, 255, 255) 2px solid ;
+    height: 40px;
+    width: 400px;
+    margin-top: 1px;
+    margin-left: 56px;
+}
+
+#intro button:hover{
+    border: rgb(0, 0, 0) 2px solid ;
+    background-color: black;
+    color: aliceblue;
+}
+
+#intro::-webkit-scrollbar{
+    display: none;
+}
+
+
+#video{    
+ width:1264px;
+}
+
+
+
+
+
+
+/*acontinacion animaciones*/
+
+
+
+
+.aplicar_animacion1{animation: ERROR1 1s ease-in-out 0.1s 2 alternate;}
+
+/*.aplicar_animacion2{animation: CORRECTO 3s ease-in-out 0.1s 1 alternate;}*/
+
+
+
+
+@keyframes ERROR1 {
+
+   0%{transform: translateX(0px);}
+   50%{transform: translateX(100px);}
+   100%{transform: translateX(-100px);}
+
+}
+
+
+
+
+
+
+/*
+@keyframes CORRECTO {
+
+   0%{transform: translate(0px);}
+   50%{transform: translate(0px,-620px);}
+   100%{transform: translate(-620,360px);}
+
+}
+*/

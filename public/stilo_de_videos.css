@@ -1,0 +1,123 @@
+body{background-color: rgb(0, 0, 0);}
+
+
+#supremo{display: flex;}
+
+
+#reproductor{
+ 
+ background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.37); /* Borde sutil que simula el reflejo del cristal */
+  border-radius: 16px;                         /* Esquinas suaves */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2); /* Sombra para darle profundidad */
+  height: 480px;
+  width: 770px;
+  margin-top: 7px;
+  margin-left: 90px;
+  border-radius: 40px;
+}
+
+
+
+#lista_de_videos{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ overflow-y: auto;  
+ background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.37); /* Borde sutil que simula el reflejo del cristal */
+  border-radius: 16px;                         /* Esquinas suaves */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2); /* Sombra para darle profundidad */
+ /* height: 480px;*/
+ height: 580px;
+  width: 300px;
+  margin-top: 7px;
+  margin-left: 5px;
+  border-radius: 40px;
+  
+}
+#lista_de_videos::-webkit-scrollbar{/* esto elimina la barra del escrol*/
+    display: none;
+}
+
+#lista_de_videos p{
+  text-align: justify;
+}
+
+
+
+
+
+
+
+#control{
+  /**/
+  display: flex;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.37); /* Borde sutil que simula el reflejo del cristal */
+  border-radius: 16px;                         /* Esquinas suaves */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2); /* Sombra para darle profundidad */
+  height: 90px;
+  /*width: 1050px;*/
+  width: 760px;
+  margin-top: 7px;
+  margin-left: 10px;
+  border-radius: 40px;
+}
+
+#control h4{
+  font-family:' Courier', monospace;
+  color: azure;
+}
+
+#video_a_reproducir{
+
+
+margin-top: 10px;
+margin-left: 10px;
+border-radius:30px ;
+
+width:730px;
+
+}
+
+
+#boton_de_reproduccion{
+    height: 480px;
+    width: 770px;
+    
+    background-color: rgba(0, 0, 0, 0);
+    border-color: rgba(0, 0, 0, 0);
+    
+    
+}
+
+
+#retroceder{
+  background-color: rgba(0, 0, 0, 0);
+  border-color: rgba(0, 0, 0, 0);
+}
+
+
+#avanzar{
+  background-color: rgba(0, 0, 0, 0);
+  border-color: rgba(0, 0, 0, 0);
+}
+
+
+#siguiente{
+  background-color: rgba(0, 0, 0, 0);
+  border-color: rgba(0, 0, 0, 0); 
+}
+
+
+#anterior{
+  background-color: rgba(0, 0, 0, 0);
+  border-color: rgba(0, 0, 0, 0);
+}
